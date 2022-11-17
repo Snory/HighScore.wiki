@@ -1,1 +1,1 @@
-Welcome to the HighScore wiki!
+Collection of notes during development
