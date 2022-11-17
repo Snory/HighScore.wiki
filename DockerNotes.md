@@ -1,0 +1,5 @@
+# Running ASP.Net core web api in container
+
+# Running SQL server in container and connect it with ASP.Net Core
+
+# HTTPs protocol in docker for ASP.Net core web api
