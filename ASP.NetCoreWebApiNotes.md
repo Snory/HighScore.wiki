@@ -12,6 +12,7 @@ To extended capabalities of the API
 * Add entity to the project HighScore.Domain
 * Add context of newly created entity to Highscore.Data.HighScoreContext
 * Run migration
+* Add repository class
 
 # Connection string in appsetting.json with EF
 ## What
