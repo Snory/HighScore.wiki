@@ -1,3 +1,6 @@
+# Hidding secrets in dockerfile
+- require special file + docker ignore
+
 # Running ASP.Net core web api in container
 
 # Running SQL server in container and connect it with ASP.Net Core
